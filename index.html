@@ -225,7 +225,7 @@
     /* Bento grid for projects */
     .bento {
       display: grid;
-      grid-template-columns: repeat(6, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 12px;
     }
 
@@ -246,15 +246,7 @@
       border-color: var(--ink-dim);
     }
 
-    .bento-item.span-4 {
-      grid-column: span 4;
-    }
-
-    .bento-item.span-3 {
-      grid-column: span 3;
-    }
-
-    .bento-item.span-2 {
+    .bento-item.span-full {
       grid-column: span 2;
     }
 
@@ -438,9 +430,7 @@
         grid-template-columns: 1fr;
       }
 
-      .bento-item.span-4,
-      .bento-item.span-3,
-      .bento-item.span-2 {
+      .bento-item.span-full {
         grid-column: span 1;
       }
 
@@ -521,10 +511,10 @@
       </div>
       <div class="term-body">
         <div><span class="prompt">$</span> cat education.txt</div>
-        <div class="val">MS Cybersecurity — Quinnipiac (May 2027) <span class="comment"># 3.84 GPA</span></div>
-        <div class="val">BS Software Engineering — Quinnipiac (May 2026) <span class="comment"># 3.45</span></div>
+        <div class="val">MS Cybersecurity — Quinnipiac <span class="comment"># May 2027</span></div>
+        <div class="val">BS Software Engineering — Quinnipiac <span class="comment"># May 2026</span></div>
         <br>
-        <div><span class="prompt">$</span> cat certs.txt</div>
+        <div><span class="prompt">$</span> cat certifications.txt</div>
         <div class="val">AWS Cloud Practitioner <span class="comment"># March 2026</span></div>
         <div class="val">Google Cybersecurity Professional <span class="comment"># April 2026</span></div>
         <br>
@@ -542,7 +532,7 @@
 
     <div class="bento">
 
-      <div class="bento-item span-4">
+      <div class="bento-item span-full">
         <div class="bento-accent" style="background: var(--accent);"></div>
         <div>
           <h3><a href="https://github.com/Eckulawiak/AI-Project">Career Services Platform</a></h3>
@@ -560,7 +550,7 @@
         </div>
       </div>
 
-      <div class="bento-item span-2">
+      <div class="bento-item">
         <div class="bento-accent" style="background: var(--amber);"></div>
         <div>
           <h3><a href="https://github.com/Eckulawiak/AWS-Image-Processor">AWS Image Pipeline</a></h3>
