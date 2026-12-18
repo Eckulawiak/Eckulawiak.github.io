@@ -1,15 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ethan Kulawiak</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
       --ink: #e8e6e3;
@@ -20,20 +17,14 @@
       --raised: #222120;
       --rule: #2a2928;
       --accent: #5ba8c8;
-      --accent-dim: rgba(91, 168, 200, 0.08);
+      --accent-dim: rgba(91,168,200,0.08);
       --amber: #e0a644;
       --red-soft: #d4675a;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: 'DM Sans', system-ui, sans-serif;
@@ -43,10 +34,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     .mono {
       font-family: 'JetBrains Mono', monospace;
@@ -64,27 +52,22 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: rgba(17, 17, 16, 0.85);
+      background: rgba(17,17,16,0.85);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--rule);
     }
-
     nav .mark {
       font-weight: 600;
       font-size: 0.95rem;
       letter-spacing: -0.01em;
     }
-
     nav .nav-links {
       display: flex;
       gap: 28px;
       font-size: 0.85rem;
       color: var(--ink-mid);
     }
-
-    nav .nav-links a:hover {
-      color: var(--ink);
-    }
+    nav .nav-links a:hover { color: var(--ink); }
 
     /* ---- HERO ---- */
     .hero {
@@ -97,7 +80,6 @@
       max-width: 1200px;
       margin: 0 auto;
     }
-
     .hero-text h1 {
       font-size: clamp(2.8rem, 5vw, 4.2rem);
       font-weight: 300;
@@ -105,23 +87,19 @@
       letter-spacing: -0.03em;
       margin-bottom: 24px;
     }
-
     .hero-text h1 strong {
       font-weight: 600;
     }
-
     .hero-text .lead {
       font-size: 1.05rem;
       color: var(--ink-mid);
       max-width: 420px;
       margin-bottom: 32px;
     }
-
     .hero-links {
       display: flex;
       gap: 12px;
     }
-
     .hero-links a {
       padding: 10px 20px;
       border-radius: 6px;
@@ -129,25 +107,16 @@
       font-weight: 500;
       transition: background 0.2s, color 0.2s;
     }
-
     .hero-links .primary {
       background: var(--accent);
       color: var(--ground);
     }
-
-    .hero-links .primary:hover {
-      background: #5fe8cf;
-    }
-
+    .hero-links .primary:hover { background: #5fe8cf; }
     .hero-links .secondary {
       border: 1px solid var(--rule);
       color: var(--ink-mid);
     }
-
-    .hero-links .secondary:hover {
-      border-color: var(--ink-dim);
-      color: var(--ink);
-    }
+    .hero-links .secondary:hover { border-color: var(--ink-dim); color: var(--ink); }
 
     /* Terminal block in hero */
     .hero-terminal {
@@ -159,7 +128,6 @@
       font-size: 0.82rem;
       line-height: 1.7;
     }
-
     .term-bar {
       background: var(--raised);
       padding: 10px 16px;
@@ -168,44 +136,23 @@
       align-items: center;
       border-bottom: 1px solid var(--rule);
     }
-
     .term-dot {
       width: 11px;
       height: 11px;
       border-radius: 50%;
       background: var(--rule);
     }
-
     .term-bar span {
       margin-left: 12px;
       font-size: 0.75rem;
       color: var(--ink-dim);
     }
-
-    .term-body {
-      padding: 20px 24px;
-    }
-
-    .term-body .prompt {
-      color: var(--accent);
-    }
-
-    .term-body .flag {
-      color: var(--amber);
-    }
-
-    .term-body .val {
-      color: var(--ink-mid);
-    }
-
-    .term-body .comment {
-      color: var(--ink-dim);
-    }
-
-    .term-body .out {
-      color: var(--ink);
-      margin-left: 0;
-    }
+    .term-body { padding: 20px 24px; }
+    .term-body .prompt { color: var(--accent); }
+    .term-body .flag { color: var(--amber); }
+    .term-body .val { color: var(--ink-mid); }
+    .term-body .comment { color: var(--ink-dim); }
+    .term-body .out { color: var(--ink); margin-left: 0; }
 
     /* ---- BENTO SECTION ---- */
     .section {
@@ -213,7 +160,6 @@
       margin: 0 auto;
       padding: 0 48px 96px;
     }
-
     .section h2 {
       font-size: 1.6rem;
       font-weight: 400;
@@ -228,7 +174,6 @@
       grid-template-columns: repeat(2, 1fr);
       gap: 12px;
     }
-
     .bento-item {
       background: var(--surface);
       border: 1px solid var(--rule);
@@ -241,14 +186,8 @@
       position: relative;
       overflow: hidden;
     }
-
-    .bento-item:hover {
-      border-color: var(--ink-dim);
-    }
-
-    .bento-item.span-full {
-      grid-column: span 2;
-    }
+    .bento-item:hover { border-color: var(--ink-dim); }
+    .bento-item.span-full { grid-column: span 2; }
 
     .bento-item h3 {
       font-size: 1.1rem;
@@ -256,25 +195,19 @@
       margin-bottom: 8px;
       letter-spacing: -0.01em;
     }
-
-    .bento-item h3 a:hover {
-      color: var(--accent);
-    }
-
+    .bento-item h3 a:hover { color: var(--accent); }
     .bento-item p {
       font-size: 0.88rem;
       color: var(--ink-mid);
       line-height: 1.55;
       flex-grow: 1;
     }
-
     .bento-stack {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
       margin-top: 16px;
     }
-
     .bento-stack span {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.7rem;
@@ -283,7 +216,6 @@
       background: var(--raised);
       color: var(--ink-dim);
     }
-
     .bento-accent {
       position: absolute;
       top: 0;
@@ -296,12 +228,7 @@
     }
 
     /* ---- REPORTS ---- */
-    .report-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1px;
-    }
-
+    .report-list { display: flex; flex-direction: column; gap: 1px; }
     .report-row {
       display: grid;
       grid-template-columns: 200px 1fr auto;
@@ -311,42 +238,31 @@
       border-bottom: 1px solid var(--rule);
       transition: background 0.2s;
     }
-
-    .report-row:first-child {
-      border-top: 1px solid var(--rule);
-    }
-
+    .report-row:first-child { border-top: 1px solid var(--rule); }
     .report-course {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.78rem;
       color: var(--ink-dim);
       white-space: nowrap;
     }
-
     .report-title {
       font-weight: 500;
       font-size: 1rem;
       letter-spacing: -0.01em;
     }
-
-    .report-title a:hover {
-      color: var(--accent);
-    }
-
+    .report-title a:hover { color: var(--accent); }
     .report-desc {
       font-size: 0.88rem;
       color: var(--ink-mid);
       margin-top: 4px;
       line-height: 1.5;
     }
-
     .report-tags {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
       justify-content: flex-end;
     }
-
     .report-tags span {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.68rem;
@@ -363,14 +279,12 @@
       grid-template-columns: repeat(4, 1fr);
       gap: 12px;
     }
-
     .skill-block {
       background: var(--surface);
       border: 1px solid var(--rule);
       border-radius: 10px;
       padding: 24px;
     }
-
     .skill-block h4 {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.72rem;
@@ -378,14 +292,12 @@
       margin-bottom: 12px;
       letter-spacing: 0.03em;
     }
-
     .skill-block ul {
       list-style: none;
       display: flex;
       flex-direction: column;
       gap: 6px;
     }
-
     .skill-block li {
       font-size: 0.9rem;
       color: var(--ink-mid);
@@ -403,15 +315,8 @@
       color: var(--ink-dim);
       font-size: 0.85rem;
     }
-
-    footer .foot-links {
-      display: flex;
-      gap: 24px;
-    }
-
-    footer a:hover {
-      color: var(--ink);
-    }
+    footer .foot-links { display: flex; gap: 24px; }
+    footer a:hover { color: var(--ink); }
 
     /* ---- RESPONSIVE ---- */
     @media (max-width: 900px) {
@@ -421,336 +326,282 @@
         min-height: auto;
         gap: 40px;
       }
-
-      .section {
-        padding: 0 24px 72px;
-      }
-
-      .bento {
-        grid-template-columns: 1fr;
-      }
-
-      .bento-item.span-full {
-        grid-column: span 1;
-      }
-
+      .section { padding: 0 24px 72px; }
+      .bento { grid-template-columns: 1fr; }
+      .bento-item.span-full { grid-column: span 1; }
       .report-row {
         grid-template-columns: 1fr;
         gap: 6px;
       }
-
-      .report-tags {
-        justify-content: flex-start;
-        margin-top: 8px;
-      }
-
-      .skills-strip {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      nav {
-        padding: 14px 24px;
-      }
-
-      footer {
-        flex-direction: column;
-        gap: 16px;
-        padding: 32px 24px 48px;
-      }
+      .report-tags { justify-content: flex-start; margin-top: 8px; }
+      .skills-strip { grid-template-columns: 1fr 1fr; }
+      nav { padding: 14px 24px; }
+      footer { flex-direction: column; gap: 16px; padding: 32px 24px 48px; }
     }
 
     @media (max-width: 500px) {
-      .skills-strip {
-        grid-template-columns: 1fr;
-      }
-
-      nav .nav-links {
-        gap: 16px;
-        font-size: 0.8rem;
-      }
+      .skills-strip { grid-template-columns: 1fr; }
+      nav .nav-links { gap: 16px; font-size: 0.8rem; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
+      html { scroll-behavior: auto; }
     }
   </style>
 </head>
-
 <body>
 
-  <nav>
-    <div class="mark">EK</div>
-    <div class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#research">Research</a>
-      <a href="#stack">Stack</a>
-      <a href="https://github.com/Eckulawiak">GitHub</a>
-    </div>
-  </nav>
+<nav>
+  <div class="mark">EK</div>
+  <div class="nav-links">
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#stack">Stack</a>
+    <a href="https://github.com/Eckulawiak">GitHub</a>
+  </div>
+</nav>
 
-  <!-- ============ HERO ============ -->
-  <div class="hero">
-    <div class="hero-text">
-      <h1>Building software.<br><strong>Breaking threats.</strong></h1>
-      <p class="lead">Software engineer and cybersecurity grad student at Quinnipiac. I build full-stack applications
-        and study how to secure them.</p>
-      <div class="hero-links">
-        <a class="primary" href="https://github.com/Eckulawiak">View GitHub</a>
-        <a class="secondary" href="https://linkedin.com/in/ethan-kulawiak">LinkedIn</a>
-      </div>
-    </div>
-
-    <div class="hero-terminal">
-      <div class="term-bar">
-        <div class="term-dot"></div>
-        <div class="term-dot"></div>
-        <div class="term-dot"></div>
-        <span>~/about</span>
-      </div>
-      <div class="term-body">
-        <div><span class="prompt">$</span> cat education.txt</div>
-        <div class="val">MS Cybersecurity — Quinnipiac <span class="comment"># May 2027</span></div>
-        <div class="val">BS Software Engineering — Quinnipiac <span class="comment"># May 2026</span></div>
-        <br>
-        <div><span class="prompt">$</span> cat certifications.txt</div>
-        <div class="val">AWS Cloud Practitioner <span class="comment"># March 2026</span></div>
-        <div class="val">Google Cybersecurity Professional <span class="comment"># April 2026</span></div>
-        <br>
-        <div><span class="prompt">$</span> ls <span class="flag">--current</span></div>
-        <div class="val">cloud-security/</div>
-        <div class="val">penetration-testing/</div>
-        <div class="val">fintech-risk-analysis/</div>
-      </div>
+<!-- ============ HERO ============ -->
+<div class="hero">
+  <div class="hero-text">
+    <h1>Building software.<br><strong>Breaking threats.</strong></h1>
+    <p class="lead">Software engineer and cybersecurity grad student at Quinnipiac. I build full-stack applications and study how they fail.</p>
+    <div class="hero-links">
+      <a class="primary" href="https://github.com/Eckulawiak">View GitHub</a>
+      <a class="secondary" href="https://linkedin.com/in/ethan-kulawiak">LinkedIn</a>
     </div>
   </div>
 
-  <!-- ============ PROJECTS ============ -->
-  <section class="section" id="projects">
-    <h2>Projects</h2>
-
-    <div class="bento">
-
-      <div class="bento-item span-full">
-        <div class="bento-accent" style="background: var(--accent);"></div>
-        <div>
-          <h3><a href="https://github.com/Eckulawiak/AI-Project">Career Services Platform</a></h3>
-          <p>Full-stack app for Quinnipiac career services. AI-generated resumes, personalized career roadmaps, skill
-            assessments, course scraping, and an admin dashboard with audit logging. Three user roles, 13 API route
-            groups, 30+ data models.</p>
-        </div>
-        <div class="bento-stack">
-          <span>react 19</span>
-          <span>express 5</span>
-          <span>typescript</span>
-          <span>supabase</span>
-          <span>gemini</span>
-          <span>rbac</span>
-        </div>
-      </div>
-
-      <div class="bento-item">
-        <div class="bento-accent" style="background: var(--amber);"></div>
-        <div>
-          <h3><a href="https://github.com/Eckulawiak/AWS-Image-Processor">AWS Image Pipeline</a></h3>
-          <p>Serverless pipeline that resizes images, runs Rekognition analysis, and stores metadata in DynamoDB.
-            Supports batch processing via zip archives.</p>
-        </div>
-        <div class="bento-stack">
-          <span>python</span>
-          <span>lambda</span>
-          <span>s3</span>
-          <span>rekognition</span>
-          <span>dynamodb</span>
-        </div>
-      </div>
-
-      <div class="bento-item span-3">
-        <div class="bento-accent" style="background: var(--red-soft);"></div>
-        <div>
-          <h3><a href="https://github.com/Eckulawiak/Deepfake-Detector">Deepfake Detector</a></h3>
-          <p>Analyzes images and videos for AI-generated manipulation. Videos are broken into frames at 2 FPS via
-            ffmpeg, each frame scored independently by Gemini, then averaged into a final confidence rating.</p>
-        </div>
-        <div class="bento-stack">
-          <span>node.js</span>
-          <span>gemini 2.5</span>
-          <span>ffmpeg</span>
-          <span>express</span>
-        </div>
-      </div>
-
-      <div class="bento-item span-3">
-        <div>
-          <h3><a href="https://github.com/Eckulawiak/Term-Project">Course Feedback Platform</a></h3>
-          <p>University course management app with enrollment tracking, structured lesson feedback, and professor
-            dashboards. JWT auth with Passport.js, Zod validation on both ends, account lockout protection.</p>
-        </div>
-        <div class="bento-stack">
-          <span>react 19</span>
-          <span>express 5</span>
-          <span>mongodb</span>
-          <span>jwt</span>
-          <span>zod</span>
-        </div>
-      </div>
-
-      <div class="bento-item span-3">
-        <div>
-          <h3><a href="https://github.com/Eckulawiak/QA-Final-Project">SmartGym — QA Testing</a></h3>
-          <p>Gym booking system built QA-first. Business logic fully isolated in a testable module with an injectable
-            clock, exercised by 20+ Jest tests covering auth, booking races, waitlist promotion, and schedule conflicts.
-            90%+ coverage.</p>
-        </div>
-        <div class="bento-stack">
-          <span>jest 30</span>
-          <span>node.js</span>
-          <span>react</span>
-          <span>express</span>
-        </div>
-      </div>
-
-      <div class="bento-item span-3">
-        <div>
-          <h3><a href="https://github.com/JLaFrance3/LanguageProcessing">NLP Part-of-Speech Tagger</a></h3>
-          <p>Java-based POS tagger reaching 97% accuracy via jackknife testing on 47,000 sentences. Python preprocessing
-            pipeline for corpus preparation and data normalization.</p>
-        </div>
-        <div class="bento-stack">
-          <span>java</span>
-          <span>python</span>
-          <span>nlp</span>
-        </div>
-      </div>
-
-      <div class="bento-item span-3">
-        <div>
-          <h3><a href="https://github.com/Eckulawiak/FanWager">MLB Prediction App</a></h3>
-          <p>Android betting app for daily MLB predictions. Room database for persistence, ViewModel + LiveData for
-            reactive UI, and API integration for live game data.</p>
-        </div>
-        <div class="bento-stack">
-          <span>kotlin</span>
-          <span>android</span>
-          <span>room db</span>
-          <span>livedata</span>
-        </div>
-      </div>
-
+  <div class="hero-terminal">
+    <div class="term-bar">
+      <div class="term-dot"></div>
+      <div class="term-dot"></div>
+      <div class="term-dot"></div>
+      <span>~/about</span>
     </div>
-  </section>
-
-  <!-- ============ RESEARCH ============ -->
-  <section class="section" id="research">
-    <h2>Security research</h2>
-
-    <div class="report-list">
-
-      <div class="report-row">
-        <div class="report-course">CYB617 · Risk Mgmt</div>
-        <div>
-          <div class="report-title"><a href="reports/chime-risk-analysis.pdf" target="_blank">Chime Financial —
-              Comprehensive Risk Analysis</a></div>
-          <div class="report-desc">Full risk assessment of a 9.5M-member neobank. NIST CSF 2.0 maturity scoring, IDOR
-            incident response scenario, regulatory notification analysis across NYDFS/CFPB/state laws, and a three-phase
-            remediation roadmap.</div>
-        </div>
-        <div class="report-tags">
-          <span>nist csf 2.0</span>
-          <span>incident response</span>
-          <span>fintech</span>
-        </div>
-      </div>
-
-      <div class="report-row">
-        <div class="report-course">CYB615 · Threat Intel</div>
-        <div>
-          <div class="report-title"><a href="reports/solarwinds-threat-intel.pdf" target="_blank">SolarWinds Supply
-              Chain Attack — Threat Intelligence Report</a></div>
-          <div class="report-desc">Analysis of APT29's compromise of the SolarWinds build system. SUNSPOT/SUNBURST
-            malware chain, full MITRE ATT&amp;CK TTP mapping, DGA-based C2 infrastructure, and supply chain integrity
-            recommendations.</div>
-        </div>
-        <div class="report-tags">
-          <span>mitre att&amp;ck</span>
-          <span>apt analysis</span>
-          <span>supply chain</span>
-        </div>
-      </div>
-
-      <div class="report-row">
-        <div class="report-course">CYB695 · Cloud Sec</div>
-        <div>
-          <div class="report-title"><a href="reports/kestrel-cloud-security.pdf" target="_blank">Kestrel Logistics —
-              Cloud Security Assessment</a></div>
-          <div class="report-desc">AWS cloud security assessment for an IoT fleet telematics provider. Supply chain
-            threat modeling, US regulatory compliance mapping, and security architecture for connected logistics
-            infrastructure.</div>
-        </div>
-        <div class="report-tags">
-          <span>aws</span>
-          <span>iot security</span>
-          <span>threat modeling</span>
-        </div>
-      </div>
-
+    <div class="term-body">
+      <div><span class="prompt">$</span> cat education.txt</div>
+      <div class="val">MS Cybersecurity — Quinnipiac (May 2027) <span class="comment"># 3.84 GPA</span></div>
+      <div class="val">BS Software Engineering — Quinnipiac (May 2026) <span class="comment"># 3.45</span></div>
+      <br>
+      <div><span class="prompt">$</span> cat certs.txt</div>
+      <div class="val">AWS Cloud Practitioner <span class="comment"># March 2026</span></div>
+      <div class="val">Google Cybersecurity Professional <span class="comment"># April 2026</span></div>
+      <br>
+      <div><span class="prompt">$</span> ls <span class="flag">--current</span></div>
+      <div class="val">cloud-security/</div>
+      <div class="val">penetration-testing/</div>
+      <div class="val">fintech-risk-analysis/</div>
     </div>
-  </section>
+  </div>
+</div>
 
-  <!-- ============ STACK ============ -->
-  <section class="section" id="stack">
-    <h2>Stack</h2>
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <h2>Projects</h2>
 
-    <div class="skills-strip">
-      <div class="skill-block">
-        <h4>Languages</h4>
-        <ul>
-          <li>JavaScript / TypeScript</li>
-          <li>Python</li>
-          <li>Java / Kotlin</li>
-          <li>SQL</li>
-        </ul>
+  <div class="bento">
+
+    <div class="bento-item span-full">
+      <div class="bento-accent" style="background: var(--accent);"></div>
+      <div>
+        <h3><a href="https://github.com/Eckulawiak/AI-Project">Career Services Platform</a></h3>
+        <p>Full-stack app for Quinnipiac career services. AI-generated resumes, personalized career roadmaps, skill assessments, course scraping, and an admin dashboard with audit logging. Three user roles, 13 API route groups, 30+ data models.</p>
       </div>
-      <div class="skill-block">
-        <h4>Frontend</h4>
-        <ul>
-          <li>React</li>
-          <li>Vite</li>
-          <li>MUI / Bootstrap</li>
-          <li>React Router</li>
-        </ul>
-      </div>
-      <div class="skill-block">
-        <h4>Backend &amp; Cloud</h4>
-        <ul>
-          <li>Node.js / Express</li>
-          <li>MongoDB / Supabase</li>
-          <li>AWS Lambda / S3 / DynamoDB</li>
-          <li>Rekognition / EventBridge</li>
-        </ul>
-      </div>
-      <div class="skill-block">
-        <h4>Security &amp; Testing</h4>
-        <ul>
-          <li>JWT / Passport.js / bcrypt</li>
-          <li>Helmet / CORS</li>
-          <li>Jest / k6</li>
-          <li>MITRE ATT&amp;CK / NIST CSF</li>
-        </ul>
+      <div class="bento-stack">
+        <span>react 19</span>
+        <span>express 5</span>
+        <span>typescript</span>
+        <span>supabase</span>
+        <span>gemini</span>
+        <span>rbac</span>
       </div>
     </div>
-  </section>
 
-  <footer>
-    <span>&copy; 2026 Ethan Kulawiak</span>
-    <div class="foot-links">
-      <a href="https://github.com/Eckulawiak">GitHub</a>
-      <a href="https://linkedin.com/in/ethan-kulawiak">LinkedIn</a>
-      <a href="mailto:ekulawiak03@gmail.com">Email</a>
+    <div class="bento-item">
+      <div class="bento-accent" style="background: var(--amber);"></div>
+      <div>
+        <h3><a href="https://github.com/Eckulawiak/AWS-Image-Processor">AWS Image Pipeline</a></h3>
+        <p>Serverless pipeline that resizes images, runs Rekognition analysis, and stores metadata in DynamoDB. Supports batch processing via zip archives.</p>
+      </div>
+      <div class="bento-stack">
+        <span>python</span>
+        <span>lambda</span>
+        <span>s3</span>
+        <span>rekognition</span>
+        <span>dynamodb</span>
+      </div>
     </div>
-  </footer>
+
+    <div class="bento-item">
+      <div class="bento-accent" style="background: var(--red-soft);"></div>
+      <div>
+        <h3><a href="https://github.com/Eckulawiak/Deepfake-Detector">Deepfake Detector</a></h3>
+        <p>Analyzes images and videos for AI-generated manipulation. Videos are broken into frames at 2 FPS via ffmpeg, each frame scored independently by Gemini, then averaged into a final confidence rating.</p>
+      </div>
+      <div class="bento-stack">
+        <span>node.js</span>
+        <span>gemini 2.5</span>
+        <span>ffmpeg</span>
+        <span>express</span>
+      </div>
+    </div>
+
+    <div class="bento-item">
+      <div>
+        <h3><a href="https://github.com/Eckulawiak/Term-Project">Course Feedback Platform</a></h3>
+        <p>University course management app with enrollment tracking, structured lesson feedback, and professor dashboards. JWT auth with Passport.js, Zod validation on both ends, account lockout protection.</p>
+      </div>
+      <div class="bento-stack">
+        <span>react 19</span>
+        <span>express 5</span>
+        <span>mongodb</span>
+        <span>jwt</span>
+        <span>zod</span>
+      </div>
+    </div>
+
+    <div class="bento-item">
+      <div>
+        <h3><a href="https://github.com/Eckulawiak/QA-Final-Project">SmartGym — QA Testing</a></h3>
+        <p>Gym booking system built QA-first. Business logic fully isolated in a testable module with an injectable clock, exercised by 20+ Jest tests covering auth, booking races, waitlist promotion, and schedule conflicts. 90%+ coverage.</p>
+      </div>
+      <div class="bento-stack">
+        <span>jest 30</span>
+        <span>node.js</span>
+        <span>react</span>
+        <span>express</span>
+      </div>
+    </div>
+
+    <div class="bento-item">
+      <div>
+        <h3><a href="https://github.com/JLaFrance3/LanguageProcessing">NLP Part-of-Speech Tagger</a></h3>
+        <p>Java-based POS tagger reaching 97% accuracy via jackknife testing on 47,000 sentences. Python preprocessing pipeline for corpus preparation and data normalization.</p>
+      </div>
+      <div class="bento-stack">
+        <span>java</span>
+        <span>python</span>
+        <span>nlp</span>
+      </div>
+    </div>
+
+    <div class="bento-item">
+      <div>
+        <h3><a href="https://github.com/Eckulawiak/FanWager">MLB Prediction App</a></h3>
+        <p>Android betting app for daily MLB predictions. Room database for persistence, ViewModel + LiveData for reactive UI, and API integration for live game data.</p>
+      </div>
+      <div class="bento-stack">
+        <span>kotlin</span>
+        <span>android</span>
+        <span>room db</span>
+        <span>livedata</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section class="section" id="research">
+  <h2>Security research</h2>
+
+  <div class="report-list">
+
+    <div class="report-row">
+      <div class="report-course">CYB617 · Risk Mgmt</div>
+      <div>
+        <div class="report-title"><a href="reports/chime-risk-analysis.pdf" target="_blank">Chime Financial — Comprehensive Risk Analysis</a></div>
+        <div class="report-desc">Full risk assessment of a 9.5M-member neobank. NIST CSF 2.0 maturity scoring, IDOR incident response scenario, regulatory notification analysis across NYDFS/CFPB/state laws, and a three-phase remediation roadmap.</div>
+      </div>
+      <div class="report-tags">
+        <span>nist csf 2.0</span>
+        <span>incident response</span>
+        <span>fintech</span>
+      </div>
+    </div>
+
+    <div class="report-row">
+      <div class="report-course">CYB615 · Threat Intel</div>
+      <div>
+        <div class="report-title"><a href="reports/solarwinds-threat-intel.pdf" target="_blank">SolarWinds Supply Chain Attack — Threat Intelligence Report</a></div>
+        <div class="report-desc">Analysis of APT29's compromise of the SolarWinds build system. SUNSPOT/SUNBURST malware chain, full MITRE ATT&amp;CK TTP mapping, DGA-based C2 infrastructure, and supply chain integrity recommendations.</div>
+      </div>
+      <div class="report-tags">
+        <span>mitre att&amp;ck</span>
+        <span>apt analysis</span>
+        <span>supply chain</span>
+      </div>
+    </div>
+
+    <div class="report-row">
+      <div class="report-course">CYB695 · Cloud Sec</div>
+      <div>
+        <div class="report-title"><a href="reports/kestrel-cloud-security.pdf" target="_blank">Kestrel Logistics — Cloud Security Assessment</a></div>
+        <div class="report-desc">AWS cloud security assessment for an IoT fleet telematics provider. Supply chain threat modeling, US regulatory compliance mapping, and security architecture for connected logistics infrastructure.</div>
+      </div>
+      <div class="report-tags">
+        <span>aws</span>
+        <span>iot security</span>
+        <span>threat modeling</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ STACK ============ -->
+<section class="section" id="stack">
+  <h2>Stack</h2>
+
+  <div class="skills-strip">
+    <div class="skill-block">
+      <h4>Languages</h4>
+      <ul>
+        <li>JavaScript / TypeScript</li>
+        <li>Python</li>
+        <li>Java / Kotlin</li>
+        <li>SQL</li>
+      </ul>
+    </div>
+    <div class="skill-block">
+      <h4>Frontend</h4>
+      <ul>
+        <li>React</li>
+        <li>Vite</li>
+        <li>MUI / Bootstrap</li>
+        <li>React Router</li>
+      </ul>
+    </div>
+    <div class="skill-block">
+      <h4>Backend &amp; Cloud</h4>
+      <ul>
+        <li>Node.js / Express</li>
+        <li>MongoDB / Supabase</li>
+        <li>AWS Lambda / S3 / DynamoDB</li>
+        <li>Rekognition / EventBridge</li>
+      </ul>
+    </div>
+    <div class="skill-block">
+      <h4>Security &amp; Testing</h4>
+      <ul>
+        <li>JWT / Passport.js / bcrypt</li>
+        <li>Helmet / CORS</li>
+        <li>Jest / k6</li>
+        <li>MITRE ATT&amp;CK / NIST CSF</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>&copy; 2026 Ethan Kulawiak</span>
+  <div class="foot-links">
+    <a href="https://github.com/Eckulawiak">GitHub</a>
+    <a href="https://linkedin.com/in/ethan-kulawiak">LinkedIn</a>
+    <a href="mailto:ekulawiak03@gmail.com">Email</a>
+  </div>
+</footer>
 
 </body>
-
 </html>
